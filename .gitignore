@@ -1,0 +1,6 @@
+__pycache__/
+/.agents/tasks/*
+!/.agents/tasks/template.md
+/.agents/receipts/*
+!/.agents/receipts/template.md
+/.claude/
